@@ -17,11 +17,9 @@ Works on all images of other flight aggregator companies.
 
 This install will only setup an ADSB+MLAT feed to adsb.lol, without impacting your existing feeds/services.
 
-Run:
+**For up to date docs, see [https://www.adsb.lol/docs/get-started/bare-metal](https://www.adsb.lol/docs/get-started/bare-metal)
 
-```
-curl -fsL -o /tmp/adsblol.sh https://adsb.lol/feed.sh && sudo bash /tmp/adsblol.sh
-```
+
 ## Manual feeding with readsb and mlat-client
 
 You probably do not want to do this unless you really know what you are doing.
